@@ -77,7 +77,7 @@ If you don't have Selenium IDE, you can download it [here](http://docs.seleniumh
 UI-manual-tests suite executes the following tests (not necessarily in the order below):
 
 | Script | Testcase |  Description | Checklist |
-| --- |:-------------:| -----------------------------------:| ----:|
+|:---:|:-------------:|:-----------------------------------|:----:|
 | 1 | create-keypair | Creates test-key1 | | 
 | 2 | import-keypair  | Imports keypair (run key_gen.sh first) | | 
 | 3 | delete-keypair | Deletes the first keypair | |
