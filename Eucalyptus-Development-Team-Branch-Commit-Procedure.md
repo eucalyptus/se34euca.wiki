@@ -7,13 +7,13 @@ After merging new code into the team branch, team/console/3.3, a developer is re
 ### Task 1. Run the automated sequence 'euca-sequence-3.2' on the team branch, team/console/3.3
 
 * This test is to detect and track any regressions in the team branch using newly built Eucalyptus in the up-to-date environment.
-  * The test _CI-ui-src-team-branch-00_ will be automatically run via Jenkins whenever there is a new commit in team/console/3.3
+  * The test **CI-ui-src-team-branch-00** will be automatically run via Jenkins whenever there is a new commit in team/console/3.3
 
 ### Task 2. Run the manual testing on the team branch, team/console/3.3
 
 #### Step 1. Launch a QA test to build the fresh installation of Eucalyptus
 
-  * Run a QA test to build the fresh Eucalyptus from scratch that freezes the machines after running the sequence 'build-n-conf-ui-00'
+  * Run a QA test to build the fresh Eucalyptus from scratch that freezes the machines after running the sequence **build-n-conf-ui-00**
     * Check out the link [http://qa-server/euca-qa/display_test.php?testname=kyo-src-ui-in-dev-01&uid=1004](http://qa-server/euca-qa/display_test.php?testname=kyo-src-ui-in-dev-01&uid=1004) for the test configuration.
 
 #### Step 2. Run the manual test in the list below
@@ -65,12 +65,13 @@ git clone https://github.com/eucalyptus/se34euca.git
 
 ### Selenium IDE
 
-On Selenium IDE, load the test suite 'UI-manual-tests' form the directory 'selenium_ide_testcase' in the cloned framework.
+On Selenium IDE, load the test suite **UI-manual-tests** form the directory **selenium_ide_testcase** in the cloned framework.
 
 If you don't have Selenium IDE, you can download it [here](http://docs.seleniumhq.org/download/).
+
 ### Selenium IDE Test Cases
 
-  * After cloning the framework, check out the directory 'selenium_ide_testcase' for the selenium IDE scripts.
+  * After cloning the framework, check out the directory **selenium_ide_testcase** for the selenium IDE scripts.
   * The test suite includes 19 tests, and when ran in the "Slow" setting in Selenium IDE, the total test takes about 8 minutes.
 
 UI-manual-tests suite executes the following tests (not necessarily in the order below): 
