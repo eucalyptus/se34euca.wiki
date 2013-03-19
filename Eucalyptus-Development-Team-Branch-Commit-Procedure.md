@@ -74,8 +74,9 @@ If you don't have Selenium IDE, you can download it [here](http://docs.seleniumh
   * After cloning the framework, check out the directory **selenium_ide_testcase** for the selenium IDE scripts.
   * The test suite includes 19 tests, and when ran in the "Slow" setting in Selenium IDE, the total test takes about 8 minutes.
 
-UI-manual-tests suite executes the following tests (not necessarily in the order below): 
-^#^ Test Name          ^ Description               ^Checklist   ^
+UI-manual-tests suite executes the following tests (not necessarily in the order below):
+
+{background:#ddd}. |_. Script |_. Testcase |_. Description | Checklist |
 |1| create-keypair | Creates test-key1 | 
 |2| import-keypair  |Imports keypair (run key_gen.sh first) | 
 |3| delete-keypair | Deletes the first keypair |
