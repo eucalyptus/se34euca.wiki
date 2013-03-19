@@ -49,7 +49,16 @@ This test is to ensure that the main functionality of the user console is intact
 | 25 | Dashboard -> Instances -> Attach volume to instance | | 
 | 26 | Dashboard -> Instances -> Detach volume | | 
 
-* Use the provided Google Spreadsheet template to fill out the results -- **NOT READY YET**
+### Google Spreadsheet Checklist Template
+
+The Checklist Template is available here, [https://docs.google.com/a/eucalyptus.com/spreadsheet/ccc?key=0AoM3lBoLzIb-dENlcng1dFAzWmc2OEt4TzNncmNWUVE#gid=0](https://docs.google.com/a/eucalyptus.com/spreadsheet/ccc?key=0AoM3lBoLzIb-dENlcng1dFAzWmc2OEt4TzNncmNWUVE#gid=0)
+
+#### Steps
+
+1. Click on the "File"
+2. Click on the option "Make a copy"
+3. Rename the template. Ex. "UI post-commit checklist template, Kyo, dfd0ae58, 031913"
+4. Fill up the green text boxes in the spreadsheet
 
 ## Selenium IDE Test
 
