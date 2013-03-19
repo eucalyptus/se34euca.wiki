@@ -77,24 +77,25 @@ If you don't have Selenium IDE, you can download it [here](http://docs.seleniumh
 UI-manual-tests suite executes the following tests (not necessarily in the order below):
 
 | Script | Testcase |  Description | Checklist |
-| --- |:-------------:| ---------------------:| ----:|
-|<. 1 |<. create-keypair |<. Creates test-key1 |<. | 
-|<. 2 |<. import-keypair  |<. Imports keypair (run key_gen.sh first) |<. | 
-|<. 3 |<. delete-keypair |<. Deletes the first keypair |<. |
-|<. 4 |<. launch-inst-from-images |<. Launches an instance from the Images landing page |<. |
-|<. 5 |<. launch-inst-from-instances |<. Launches an instance from the Instances landing page |<. |
-|<. 6 |<. launch-inst-from-dboard |<. Launches an instance from the dashboard |<. |
-|<. 7 |<. launch-more-like-this |<. Launches more of the first running instance |<. | 
-|<. 8 |<. create-security-group |<. Creates a security group and adds enable TCP and ICMP rules |<. |
-|<. 9 |<. create-volume |<. Creates a 1G volume |<. |
-|<. 10 |<. allocate-ip |<.. Allocates an IP address |<. |
-|<. 11 |<. associate-ip-land-inst |<. Associates first available IP from the Instance landing page to the first instance |<. |
-|<. 12 |<. release-ip-to-cloud |<. Releases the first un-associated IP to cloud |<. |
-|<. 13 |<. release-ip-while-associated |<. Releases the first associated IP to cloud |<. | 
-|<. 14 |<. attach-volume |<. Attaches the first available volume to the first running instance |<. |
-|<. 15 |<. detach-volume |<. Detaches the first attached volume |<. |
-|<. 16 |<. snapshot-from-volume |<. Creates snapshot from the first volume from the Volumes landing page |<. |
-|<. 17 |<. snapshot-from-snap |<. Creates a snapshot from the Snapshots landing page |<. |
-|<. 18 |<. snapshot-to-volume |<. Creates a volume from the first snapshot |<. |
-|<. 19 |<. delete-security-group |<. deletes the first security group |<. |
+| --- |:-------------:| -----------------------------------:| ----:|
+| 1 | create-keypair | Creates test-key1 | | 
+| 2 | import-keypair  | Imports keypair (run key_gen.sh first) | | 
+| 3 | delete-keypair | Deletes the first keypair | |
+| 4 | launch-inst-from-images | Launches an instance from the Images landing page | |
+| 5 | launch-inst-from-instances | Launches an instance from the Instances landing page | |
+| 6 | launch-inst-from-dboard | Launches an instance from the dashboard | |
+| 7 | launch-more-like-this | Launches more of the first running instance | | 
+| 8 | create-security-group | Creates a security group and adds enable TCP and ICMP rules | |
+| 9 | create-volume | Creates a 1G volume | |
+| 10 | allocate-ip | Allocates an IP address | |
+| 11 | associate-ip-land-inst | Associates first available IP from the Instance landing page to the first instance | |
+| 12 | release-ip-to-cloud | Releases the first un-associated IP to cloud | |
+| 13 | release-ip-while-associated | Releases the first associated IP to cloud | | 
+| 14 | attach-volume | Attaches the first available volume to the first running instance | |
+| 15 | detach-volume | Detaches the first attached volume | |
+| 16 | snapshot-from-volume | Creates snapshot from the first volume from the Volumes landing page | |
+| 17 | snapshot-from-snap | Creates a snapshot from the Snapshots landing page | |
+| 18 | snapshot-to-volume | Creates a volume from the first snapshot | |
+| 19 | delete-security-group | deletes the first security group | |
+
 
