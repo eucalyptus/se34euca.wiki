@@ -54,23 +54,20 @@ This test is to ensure that the main functionality of the user console is intact
 The test suite of Selenium IDE is available to assist developers to perform the Task 2 above.
 
 ### Clone the automated UI test framework from Github
-Github link:
-
-[[https://github.com/eucalyptus/se34euca.git]]
+Github link for the UI test framework:
+[https://github.com/eucalyptus/se34euca.git](https://github.com/eucalyptus/se34euca.git)
 
 How to clone the framework:
-
-<code>
+`
 git clone https://github.com/eucalyptus/se34euca.git
-</code>
+`
 
 ### Selenium IDE
 
 On Selenium IDE, load the test suite 'UI-manual-tests' form the directory 'selenium_ide_testcase' in the cloned framework.
 
-If you don't have Selenium IDE, you can download it here:
-
-[[http://docs.seleniumhq.org/download/]]
+If you don't have Selenium IDE, you can download it 
+[http://docs.seleniumhq.org/download/](here).
 
 ### Selenium IDE Test Cases
 
