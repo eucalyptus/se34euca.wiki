@@ -20,34 +20,34 @@ After merging new code into the team branch, team/console/3.3, a developer is re
 
 This test is to ensure that the main functionality of the user console is intact in the team branch at all time. 
 
-| Item | Test Procedure | Checklist | Pass/Fail |
-|:---:|:-----------------------------------|:-----------------------|:----:|
-| 1 | Dashboard -> Network & security -> Key pairs -> Create new key pair | | |
-| 2 | Dashboard -> Network & security -> Key pairs -> Delete a key pair | | |
-| 3 | Dashboard -> Network & security -> Import keypair | | |
-| 4 | Dashboard -> Network & security -> Create new security group -> Group created -> Create an empty group | | |
-| 5 | Dashboard -> Network & security -> Modify Security group -> Add SSH, HTTP, and ICMP rules | | |
-| 6 | Dashboard -> Network & security -> Delete a security group | | |
-| 7 | Dashboard -> Network & security -> Create new security group -> Group created -> Create with SSH, HTTP, and ICMP rules enabled | | |
-| 8 | Dashboard -> Network & security -> Allocate IP -> Allocate 2 IPs | | |
-| 9 | Dashboard -> Launch instance | | |
-| 10 | Dashboard -> Images -> Launch instance | | |
-| 11 | Dashboard -> Instances -> Terminate instances | | |
-| 12 | Dashboard -> Instances -> Launch instance | | |
-| 13 | Dashboard -> Instances -> Launch more like this one | | |
-| 14 | Dashboard -> Instances -> Associate IP to instance | | |
-| 15 | Dashboard -> Instances -> Disassociate IP | | |
-| 16 | Dashboard -> Network & security -> IP Addresses -> Associate IP to instance | | |
-| 17 | Dashboard -> Network & security -> IP Addresses -> Disassociate IP | | |
-| 18 | Dashboard -> Network & security -> IP Addresses -> Release IP to cloud | | |
-| 19 | Dashboard -> Storage -> Volumes -> Create volume | | |
-| 20 | Dashboard -> Storage -> Volumes -> Create snapshot from volume | | |
-| 21 | Dashboard -> Storage -> Snapshots -> Create volume from snapshot | | |
-| 22 | Dashboard -> Storage -> Snapshots -> Create Image from snapshot | | |
-| 23 | Dashboard -> Storage -> Volumes -> Attach volume to instance | | |
-| 24 | Dashboard -> Storage -> Volumes -> Detach volume | | |
-| 25 | Dashboard -> Instances -> Attach volume to instance | | |
-| 26 | Dashboard -> Instances -> Detach volume | | |
+| Item | Test Procedure | Pass/Fail |
+|:---:|:-----------------------------------|:----:|
+| 1 | Dashboard -> Network & security -> Key pairs -> Create new key pair | | 
+| 2 | Dashboard -> Network & security -> Key pairs -> Delete a key pair | | 
+| 3 | Dashboard -> Network & security -> Import keypair | | 
+| 4 | Dashboard -> Network & security -> Create new security group -> Group created -> Create an empty group | | 
+| 5 | Dashboard -> Network & security -> Modify Security group -> Add SSH, HTTP, and ICMP rules | | 
+| 6 | Dashboard -> Network & security -> Delete a security group | | 
+| 7 | Dashboard -> Network & security -> Create new security group -> Group created -> Create with SSH, HTTP, and ICMP rules enabled | | 
+| 8 | Dashboard -> Network & security -> Allocate IP -> Allocate 2 IPs | | 
+| 9 | Dashboard -> Launch instance | | 
+| 10 | Dashboard -> Images -> Launch instance | | 
+| 11 | Dashboard -> Instances -> Terminate instances | | 
+| 12 | Dashboard -> Instances -> Launch instance | | 
+| 13 | Dashboard -> Instances -> Launch more like this one | | 
+| 14 | Dashboard -> Instances -> Associate IP to instance | | 
+| 15 | Dashboard -> Instances -> Disassociate IP | | 
+| 16 | Dashboard -> Network & security -> IP Addresses -> Associate IP to instance | | 
+| 17 | Dashboard -> Network & security -> IP Addresses -> Disassociate IP | | 
+| 18 | Dashboard -> Network & security -> IP Addresses -> Release IP to cloud | | 
+| 19 | Dashboard -> Storage -> Volumes -> Create volume | | 
+| 20 | Dashboard -> Storage -> Volumes -> Create snapshot from volume | | 
+| 21 | Dashboard -> Storage -> Snapshots -> Create volume from snapshot | | 
+| 22 | Dashboard -> Storage -> Snapshots -> Create Image from snapshot | | 
+| 23 | Dashboard -> Storage -> Volumes -> Attach volume to instance | | 
+| 24 | Dashboard -> Storage -> Volumes -> Detach volume | | 
+| 25 | Dashboard -> Instances -> Attach volume to instance | | 
+| 26 | Dashboard -> Instances -> Detach volume | | 
 
 * Use the provided Google Spreadsheet template to fill out the results -- **NOT READY YET**
 
