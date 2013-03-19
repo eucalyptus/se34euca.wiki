@@ -6,9 +6,8 @@ After merging new code into the team branch, team/console/3.3, a developer is re
 
 ### Task 1. Run the automated sequence 'euca-sequence-3.2' on the team branch, team/console/3.3
 
-This test is to detect and track any regressions in the team branch using newly built Eucalyptus in the up-to-date environment.
-
-<note>The test 'CI-ui-src-team-branch-00' will be automatically run via Jenkins whenever there is a new commit in team/console/3.3</note>
+* This test is to detect and track any regressions in the team branch using newly built Eucalyptus in the up-to-date environment.
+  * The test 'CI-ui-src-team-branch-00' will be automatically run via Jenkins whenever there is a new commit in team/console/3.3
 
 ### Task 2. Run the manual testing on the team branch, team/console/3.3
 
