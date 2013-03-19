@@ -1,26 +1,25 @@
-====== UI Team Branch Commit Checklist ======
+# UI Team Branch Commit Checklist
 
-===== After Merge Tasks =====
+## After Merge Tasks
 
 After merging new code into the team branch, team/console/3.3, a developer is required to perform the following tasks:
 
-=== Task 1. Run the automated sequence 'euca-sequence-3.2' on the team branch, team/console/3.3 ===
+### Task 1. Run the automated sequence 'euca-sequence-3.2' on the team branch, team/console/3.3
 
 This test is to detect and track any regressions in the team branch using newly built Eucalyptus in the up-to-date environment.
 
 <note>The test 'CI-ui-src-team-branch-00' will be automatically run via Jenkins whenever there is a new commit in team/console/3.3</note>
 
-=== Task 2. Run the manual testing on the team branch, team/console/3.3 ===
+### Task 2. Run the manual testing on the team branch, team/console/3.3
 
-== Step 1. Launch a QA test to build the fresh installation of Eucalyptus ==
+#### Step 1. Launch a QA test to build the fresh installation of Eucalyptus
 
   * Run a QA test to build the fresh Eucalyptus from scratch that freezes the machines after running the sequence 'build-n-conf-ui-00'
     * Check out the link [[http://qa-server/euca-qa/display_test.php?testname=kyo-src-ui-in-dev-01&uid=1004]] for the test configuraion.
 
-== Step 2. Run the manual test in the list below ==
+#### Step 2. Run the manual test in the list below
 
 This test is to ensure that the main functionality of the user console is intact in the team branch at all time. 
-
 
    - Dashboard -> Network & security -> Key pairs -> Create new key pair
    - Dashboard -> Network & security -> Key pairs -> Delete a key pair
@@ -51,11 +50,11 @@ This test is to ensure that the main functionality of the user console is intact
 
 <note>Use the provided Google Spreadsheet template to fill out the results -- NOT READY YET</note>
 
-==== Selenium IDE Test ====
+## Selenium IDE Test
 
 The test suite of Selenium IDE is available to assist developers to perform the Task 2 above.
 
-=== Clone the automated UI test framework from Github ===
+### Clone the automated UI test framework from Github
 Github link:
 
 [[https://github.com/eucalyptus/se34euca.git]]
@@ -66,8 +65,7 @@ How to clone the framework:
 git clone https://github.com/eucalyptus/se34euca.git
 </code>
 
-
-=== Selenium IDE ===
+### Selenium IDE
 
 On Selenium IDE, load the test suite 'UI-manual-tests' form the directory 'selenium_ide_testcase' in the cloned framework.
 
@@ -75,7 +73,7 @@ If you don't have Selenium IDE, you can download it here:
 
 [[http://docs.seleniumhq.org/download/]]
 
-=== Selenium IDE Test Cases ===
+### Selenium IDE Test Cases
 
   * After cloning the framework, check out the directory 'selenium_ide_testcase' for the selenium IDE scripts.
   * The test suite includes 19 tests, and when ran in the "Slow" setting in Selenium IDE, the total test takes about 8 minutes.
