@@ -53,15 +53,16 @@ SSH back in after the reboot
 
 `export DISPLAY=:0`
 
-** For non-vagrant users, PYTHONPATH should be the parent directory of ./se34euca
-
 `./runtest_volume.py -i 10.111.5.65 -p 8888 -a ui-test-acct-00 -u user00 -w mypassword1 -t create_volume`
 
 Check out the README.md file for more examples.
 
 `cat ./README.md`
 
+** For non-vagrant users, PYTHONPATH should be the parent directory of ./se34euca
 
+
+***
 ***
 
 ### In Case of Restart of the Image
