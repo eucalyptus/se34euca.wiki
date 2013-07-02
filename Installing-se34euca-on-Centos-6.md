@@ -70,7 +70,7 @@ In order to run se34euca, you will need to run the following commands:
 
 `Xvfb :0 -ac 2> /dev/null &`
 
-`sudo nohup java -jar /root/selenium-server/selenium-server-standalone-2.32.0.jar > /tmp/selenium-server.out 2> /tmp/selenium-server.err &`
+`sudo nohup java -jar /root/selenium-server/selenium-server-standalone-2.32.0.jar &`
 
 `cd ~/se34euca`
 
