@@ -8,19 +8,17 @@ Click the link **OS X hosts ->  Intel Macs** to download the .dmg installation f
 
 ** Last time checked the latest version of Virtual Box had some issues on my Mac
 
-** Step 2. RUN VIRTUAL BOX **
+**Step 2. RUN VIRTUAL BOX**
 
 When the installation is complete, go to the **Applications** folder on your Mac and run **Virtual Box**.
 
-
-### STEP 3. INSTALL VAGRANT
+**STEP 3. INSTALL VAGRANT**
 
 http://downloads.vagrantup.com/tags/v1.2.2
 
 Click the link **Vagrant-1.2.2.dmg** to download and install Vagrant.
 
-
-### STEP 4. SETUP VAGRANT BOX
+**STEP 4. SETUP VAGRANT BOX**
 
 http://www.vagrantbox.es/
 
@@ -36,7 +34,6 @@ Run the command lines below to setup Vagrant:
 
 `vagrant up`
 
-
-### STEP 5. SSH INTO THE VIRTUAL BOX VIA VAGRANT
+**STEP 5. SSH INTO THE VIRTUAL BOX VIA VAGRANT**
 
 `vagrant ssh`
