@@ -4,9 +4,9 @@
 
 https://www.virtualbox.org/wiki/Download_Old_Builds_4_2
 
-Click the link _OS X hosts ->  Intel Macs_ to download the .dmg installation file for Virtual Box 4.2.12 **
+Click the link _OS X hosts ->  Intel Macs_ to download the .dmg installation file for _Virtual Box 4.2.12_ **
 
-** Last time checked the latest version of Virtual Box had some issues on my Mac
+** Last time checked the latest release (4.2.14) of Virtual Box had issues on my Mac
 
 **Step 2. RUN VIRTUAL BOX**
 
