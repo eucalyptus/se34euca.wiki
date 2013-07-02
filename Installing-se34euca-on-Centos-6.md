@@ -21,15 +21,15 @@ The steps below are based on the Vagrant virtual image:
 
 **Step 2. Update the image**
 
-`sudo yum -y update` **
+`sudo yum -y update`
 
-`sudo reboot`
+`sudo reboot` **
 
 SSH back in after the reboot
  
 `vagrant ssh`
 
-** On my Mac, it has been the case where the update would get stuck and the following reboot would result in kernel panic. In my case, I skipped the reboot of the image after update, and it worked
+** Suggested, yet not necessary
 
 **Step 3. Clone se34euca**
 
@@ -49,11 +49,11 @@ SSH back in after the reboot
 
 `cd ~/se34euca`
 
-`export PYTHONPATH=$PYTHONPATH:/home/vagrant`
+`export PYTHONPATH=$PYTHONPATH:/home/vagrant` **
 
 `export DISPLAY=:0`
 
-** PYTHONPATH should be the parent directory of ./se34euca
+** For non-vagrant users, PYTHONPATH should be the parent directory of ./se34euca
 
 **Step 6. Run se34euca**
 
