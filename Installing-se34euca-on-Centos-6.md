@@ -5,12 +5,12 @@
 Have a freshly installed **CentOS 6** image running -- virtual or bare-metal.
 
 * Check out the wiki on how to setup **Vagrant/Virtual Box** on your Mac:
-https://github.com/eucalyptus/se34euca/wiki/Installing-Virtual-Box-and-Vagrant-on-Mac-OS-X 
+[Installing Virtual Box and Vagrant on Max OS X](https://github.com/eucalyptus/se34euca/wiki/Installing-Virtual-Box-and-Vagrant-on-Mac-OS-X) 
  
 
 ***
 
-## Installing se34euca
+## Installing se34euca (6 Steps)
 
 The steps below are based on the Vagrant virtual image:
   * CentOS 6.4 x86_64 Minimal (VirtualBox Guest Additions 4.2.12, Chef 11.4.4, Puppet 3.1.1)
