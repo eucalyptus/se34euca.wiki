@@ -1,15 +1,14 @@
-
 ***
 
-### Step 1. INSTALL VIRTUAL BOX 4.2.12**
+**Step 1. INSTALL VIRTUAL BOX 4.2.12**
 
 https://www.virtualbox.org/wiki/Download_Old_Builds_4_2
 
-Click the link **OS X hosts ->  Intel Macs** to download the .dmg installation file
+Click the link **OS X hosts ->  Intel Macs** to download the .dmg installation file for Virtual Box 4.2.12 **
 
 ** Last time checked the latest version of Virtual Box had some issues on my Mac
 
-### Step 2. RUN VIRTUAL BOX
+** Step 2. RUN VIRTUAL BOX **
 
 When the installation is complete, go to the **Applications** folder on your Mac and run **Virtual Box**.
 
