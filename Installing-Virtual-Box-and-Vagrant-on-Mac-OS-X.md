@@ -4,19 +4,19 @@
 
 https://www.virtualbox.org/wiki/Download_Old_Builds_4_2
 
-Click the link **OS X hosts ->  Intel Macs** to download the .dmg installation file for Virtual Box 4.2.12 **
+Click the link _OS X hosts ->  Intel Macs_ to download the .dmg installation file for Virtual Box 4.2.12 **
 
 ** Last time checked the latest version of Virtual Box had some issues on my Mac
 
 **Step 2. RUN VIRTUAL BOX**
 
-When the installation is complete, go to the **Applications** folder on your Mac and run **Virtual Box**.
+When the installation is complete, go to the _Applications_ folder on your Mac and run _Virtual Box_.
 
 **STEP 3. INSTALL VAGRANT**
 
 http://downloads.vagrantup.com/tags/v1.2.2
 
-Click the link **Vagrant-1.2.2.dmg** to download and install Vagrant.
+Click the link _Vagrant-1.2.2.dmg_ to download and install Vagrant.
 
 **STEP 4. SETUP VAGRANT BOX**
 
