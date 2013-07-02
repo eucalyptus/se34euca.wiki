@@ -77,3 +77,5 @@ In order to run se34euca, you will need to run the following commands:
 `export PYTHONPATH=$PYTHONPATH:/home/vagrant` **
 
 `export DISPLAY=:0`
+
+** For non-vagrant users, PYTHONPATH should be the parent directory of ./se34euca
