@@ -1,5 +1,3 @@
-# Installing Virtual Box and Vagrant on Mac OS X
-
 
 ### Step 1. INSTALL VIRTUAL BOX 4.2.12
 
