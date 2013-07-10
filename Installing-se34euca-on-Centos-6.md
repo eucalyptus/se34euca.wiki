@@ -81,7 +81,7 @@ In order to run se34euca, you will need to run the following commands:
 
 ** For non-vagrant users, PYTHONPATH should be the parent directory of ./se34euca
 
-### OR
+**OR**
 
 Add the 2 lines below to the file .bash_profile in your home directory:
 
