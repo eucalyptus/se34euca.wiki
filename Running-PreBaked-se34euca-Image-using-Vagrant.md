@@ -14,3 +14,8 @@ Run the command lines below to run the pre-baked se34euca image using Vagrant:
 `vagrant up`
 
 `vagrant ssh`
+
+### Run se34euca
+
+Check out the USAGE section of [README.md](https://github.com/eucalyptus/se34euca/blob/master/README.md)
+
