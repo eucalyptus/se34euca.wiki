@@ -80,3 +80,20 @@ In order to run se34euca, you will need to run the following commands:
 `export DISPLAY=:0`
 
 ** For non-vagrant users, PYTHONPATH should be the parent directory of ./se34euca
+
+### OR
+
+Add the 2 lines below to the file .bash_profile in your home directory:
+
+`export PYTHONPATH=$PYTHONPATH:/home/vagrant`
+
+`export DISPLAY=:0`
+
+Add the 2 line below to the file /etc/rc.local as root:
+
+`Xvfb :0 -ac 2> /dev/null &`
+
+`java -jar /root/selenium-server/selenium-server-standalone-2.32.0.jar > /tmp/selenium-server-log.stdout 2> /tmp/selenium-server-log.stderr &`
+
+
+
