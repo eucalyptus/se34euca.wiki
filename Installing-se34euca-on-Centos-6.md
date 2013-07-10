@@ -49,7 +49,7 @@ SSH back in after the reboot
 
 `cd ~/se34euca`
 
-`export PYTHONPATH=$PYTHONPATH:/home/vagrant` **
+`export PYTHONPATH=$PYTHONPATH:/home/vagrant/se34euca` **
 
 `export DISPLAY=:0`
 
