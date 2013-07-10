@@ -75,7 +75,7 @@ In order to run se34euca, you will need to run the following commands:
 
 `cd ~/se34euca`
 
-`export PYTHONPATH=$PYTHONPATH:/home/vagrant` **
+`export PYTHONPATH=$PYTHONPATH:/home/vagrant/se34euca` **
 
 `export DISPLAY=:0`
 
@@ -85,7 +85,7 @@ In order to run se34euca, you will need to run the following commands:
 
 Add the 2 lines below to the file .bash_profile in your home directory:
 
-`export PYTHONPATH=$PYTHONPATH:/home/vagrant`
+`export PYTHONPATH=$PYTHONPATH:/home/vagrant/se34euca`
 
 `export DISPLAY=:0`
 
