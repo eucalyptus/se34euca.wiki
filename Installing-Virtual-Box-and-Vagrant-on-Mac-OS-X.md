@@ -24,7 +24,7 @@ Click the link _Vagrant-1.2.2.dmg_ to download and install Vagrant.
 
 http://www.vagrantbox.es/
 
-Recommand the image below for running SE34EUCA:
+Recommand the image below for installing SE34EUCA:
 
   * CentOS 6.4 x86_64 Minimal (VirtualBox Guest Additions 4.2.12, Chef 11.4.4, Puppet 3.1.1)
 
@@ -36,7 +36,7 @@ Run the command lines below to setup Vagrant:
 
 `vagrant up`
 
-* Check out the wiki page [Running PreBaked se34euca Image using Vagrant](https://github.com/eucalyptus/se34euca/wiki/Running-PreBaked-se34euca-Image-using-Vagrant) if wants to run a pre-baked image of se34euca
+* Check out the wiki page [Running PreBaked se34euca Image using Vagrant](https://github.com/eucalyptus/se34euca/wiki/Running-PreBaked-se34euca-Image-using-Vagrant) if wants to run a pre-baked image of SE34EUCA
 
 **STEP 5. SSH INTO THE VIRTUAL BOX VIA VAGRANT**
 
