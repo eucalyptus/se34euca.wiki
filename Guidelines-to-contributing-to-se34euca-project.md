@@ -7,6 +7,6 @@
 
 3.  Once the test case/code is ready, send out an email to notify all contributors that you are ready to submit changes/code. Allow 24 hours for everyone to answer. If no one objects,  do a pull request to the se34euca project.  For information on how to do a pull request in Github, refer to the following help link: [http://help.github.com/send-pull-requests/](http://help.github.com/send-pull-requests/).
 
-4.  Before code is merged into the main branch of se34euca project, it has to be reviewed
+4.  Before code is merged into the main branch of se34euca project, it has to be reviewed.
 
 If there are any questions on how to set up se34euca and create a test case script, please refer to the following blog:  coming soon.  
