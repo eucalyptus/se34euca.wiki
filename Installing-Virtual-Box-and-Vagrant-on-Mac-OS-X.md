@@ -36,6 +36,8 @@ Run the command lines below to setup Vagrant:
 
 `vagrant up`
 
+* Check out the wiki page [Running PreBaked se34euca Image using Vagrant](https://github.com/eucalyptus/se34euca/wiki/Running-PreBaked-se34euca-Image-using-Vagrant) if wants to run a pre-baked image of se34euca
+
 **STEP 5. SSH INTO THE VIRTUAL BOX VIA VAGRANT**
 
 `vagrant ssh`
