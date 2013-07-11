@@ -7,7 +7,7 @@
 
 Run the command lines below to run the pre-baked se34euca image using Vagrant:
 
-`vagrant box add ui-tester <url_for_pre-baked_se34euca_image>`
+`vagrant box add ui-tester https://s3-us-west-2.amazonaws.com/se34euca-vagrant-image/se34euca-vagrant-image-2cdb07b130.box`
 
 `vagrant init ui-tester`
 
