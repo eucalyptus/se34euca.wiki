@@ -9,4 +9,4 @@
 
 4.  Before code is merged into the main branch of se34euca project, it has to be reviewed.
 
-If there are any questions on how to set up se34euca and create a test case script, please refer to the following blog:  coming soon.  
+If there are any questions on how to set up se34euca and create a test case script, please email to: alice@eucalyptus.com
