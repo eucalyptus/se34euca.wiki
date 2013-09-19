@@ -24,7 +24,7 @@ http://www.ministryoftesting.com/2011/04/selenium-commands-locators-explained/
 
 After you find locators that work, edit the test in your branch and run it to make sure that it consistently locates the problem element(s).  
 
-After you successfully updated the test in your branch, file an issue for it in Selenium IDE issue tracker. That way all se34euca users will be notified. Ton issue a pull request refer to  ["Guidelines to contributing to se34euca project"](https://github.com/eucalyptus/se34euca/wiki/Guidelines-to-contributing-to-se34euca-project)
+After you successfully updated the test in your branch, file an issue for it in Selenium IDE issue tracker. That way all se34euca users will be notified. To issue a pull request refer to  ["Guidelines to contributing to se34euca project"](https://github.com/eucalyptus/se34euca/wiki/Guidelines-to-contributing-to-se34euca-project)
 
 
 
